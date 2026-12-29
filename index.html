@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بلاغات 940 | مخاطر نظم المعلومات</title>
+<meta name="description" content="استكشف مسار البلاغ البلدي ومؤشرات مدة الإغلاق وسيناريوهات المخاطر وجدوى المعالجة في دراسة أكاديمية بجامعة جدة.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#journey" aria-label="بلاغات 940، الرئيسية"><svg width="38" height="42" viewBox="0 0 40 44" fill="none"><path d="M20 2 3 9v12c0 10 9 17 17 21 8-4 17-11 17-21V9Z" fill="#11515B" stroke="#63E5D5" stroke-width="2"/><path d="M11 26V16h5v10m3 0V11h5v15m3 0v-8h3v8M10 29h20" stroke="#9affeb" stroke-width="2"/></svg><b>بلاغات <bdi>940</bdi></b></a>
+<nav><a href="#journey" class="current">رحلة البلاغ</a><a href="#time">مؤشرات الإغلاق</a><a href="#risks">المخاطر</a><a href="#value">الجدوى</a></nav>
+<button class="outline" id="about">عن المشروع <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 11v6m0-10v2"/></svg></button>
+</div></header>
+<main>
+<section id="journey">
+<div class="hero wrap">
+<article>
+<div class="tag"><span></span> جامعة جدة &nbsp; / &nbsp; إدارة مخاطر نظم المعلومات</div>
+<h1>من استقبال البلاغ<br>إلى <em>قرار الإغلاق</em></h1>
+<p>هل يطابق وقت إغلاق البلاغ وقت إنجاز العمل الميداني؟ تتبّع البلاغ في مدينة افتراضية، واكتشف الخطر في كل مرحلة.</p>
+<div class="actions"><button id="tour" class="primary">ابدأ الرحلة</button><a class="outline" href="#time">استكشف المؤشرات</a></div>
+<div id="station" aria-live="polite"></div>
+</article>
+<div class="city">
+<div class="vista"><canvas id="scene" width="1440" height="1100" aria-label="مجسم لمدينة افتراضية، اختر مرحلة من الأزرار فوق المباني"></canvas>
+<div id="pins"></div></div>
+<div class="helper"><button id="reset" aria-label="استعادة زاوية المدينة" title="استعادة زاوية المدينة"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10a9 9 0 1 1 1 6M3 4v6h6"/></svg></button><span>اسحب لتغيير الزاوية أو اضغط على محطة</span></div>
+</div>
+</div>
+</section>
+<section id="time" class="wrap section">
+<div class="tag"><span></span> بيانات بلاغات 940 &nbsp; / &nbsp; الربع الأول 2026</div>
+<h2>لماذا نراجع بلاغات مارس؟</h2>
+<p>من بين البلاغات المؤهلة، استغرق إغلاق <bdi>9.94%</bdi> منها أكثر من 75 ساعة خلال الربع. وعند فحص كل شهر على حدة، تجاوز مارس وحده حدّ التحمّل المقترح البالغ <bdi>10%</bdi>.</p>
+<div class="metrics">
+<div><small>إجمالي البلاغات</small><strong>34,100</strong></div>
+<div><small>المؤهلة لحساب المدة</small><strong>33,678</strong></div>
+<div><small>تجاوزت 75 ساعة</small><strong>3,346</strong></div>
+<div><small>نسبة التجاوز للربع</small><strong>9.94%</strong></div>
+</div>
+<div class="panel split">
+<div><h3>نسبة التجاوز شهريًا</h3><p class="hint">اختر شهرًا لمقارنة نسبته بحدّ التحمّل.</p><div class="legend"><i></i>حدّ التحمّل المقترح <bdi>10%</bdi></div><div id="bars"></div></div>
+<div class="inset"><div id="insight" aria-live="polite"></div><p>الخطوة المقترحة هي مقارنة أوقات الإغلاق المسجّلة بأوقات إنجاز العمل ميدانيًا. طول المدة وحده لا يثبت وجود خطأ في التسجيل.</p><button class="plain" id="review">استعرض خطر الإغلاق</button></div>
+</div>
+</section>
+<section id="risks" class="wrap section">
+<div class="tag"><span></span> سيناريوهات افتراضية &nbsp; / &nbsp; <bdi>ISO 31000:2018</bdi></div>
+<h2>أيّ المخاطر نعالج أولًا؟</h2>
+<p>جاءت موثوقية الإغلاق أولًا، ثم دقة الإحالة. اختر خطرًا لمعرفة الإجراء المقترح ومؤشر المتابعة. نحسب درجة الخطر بضرب الاحتمالية في الأثر.</p>
+<div class="panel split matrixBox">
+<div><h3>مصفوفة المخاطر</h3>
+<div class="gridCore"><div class="yName">الاحتمالية</div><div id="matrix"></div><div class="xName">الأثر</div></div>
+<div class="key"><span>منخفض</span><span>متوسط</span><span>مرتفع</span><span>حرج</span></div></div>
+<div><div id="riskList"></div><div id="riskInfo" aria-live="polite"></div></div>
+</div>
+</section>
+<section id="value" class="wrap section">
+<div class="tag"><span></span> محاكاة أكاديمية &nbsp; / &nbsp; السنة الأولى</div>
+<h2>هل تستحق الضوابط تكلفتها؟</h2>
+<p>فعّل كل ضابط على حدة، وشاهد أثره على الخسارة السنوية المتوقعة للخطرين الأعلى أولوية. المبالغ بالريال السعودي.</p>
+<div class="panel split money">
+<div>
+<h3>الضوابط المقترحة</h3>
+<label><input type="checkbox" id="c4" checked><span>التحقق من الإغلاق <bdi>R04</bdi><small>تدقيق وقت الإغلاق وتسجيل التعديلات</small></span><b>25,000</b></label>
+<label><input type="checkbox" id="c3" checked><span>التحقق من الإحالة <bdi>R03</bdi><small>فحص الاختصاص ومراجعة الحالات الملتبسة</small></span><b>20,000</b></label>
+<details><summary>كيف حُسبت التقديرات؟</summary><p>الخسارة السنوية المتوقعة تساوي خسارة الحدث الواحد مضروبة في عدد مرات وقوعه المفترضة سنويًا. يفترض النموذج ثبات خسارة الحدث وتغيّر التكرار بعد تطبيق الضابط.</p><p>في سيناريو الإغلاق، تبلغ خسارة الحدث 42,000 ريال وينخفض التكرار من 4 مرات إلى مرة سنويًا. وفي سيناريو الإحالة، تبلغ الخسارة 22,500 ريال وينخفض التكرار من 6 مرات إلى مرتين سنويًا.</p><p>نطرح تكلفة الضوابط من الخسائر المتجنّبة لحساب صافي المنفعة في السنة الأولى.</p></details>
+</div>
+<div id="estimate" aria-live="polite"></div>
+</div>
+<p class="note">تستند المحاكاة إلى افتراضات أكاديمية، ولا تمثّل خسائر أو وفورات فعلية لأمانة منطقة الرياض. بعد تطبيق الضوابط، يلزم التحقق من فعاليتها وإعادة تقييم المخاطر المتبقية قبل قبولها.</p>
+</section>
+</main>
+<footer><div class="wrap"><div><b>ياسر السهلي · جامعة جدة</b><p>مشروع جماعي للماجستير التنفيذي في نظم المعلومات الإدارية</p></div><button class="plain" id="source">المصادر وحدود الدراسة</button></div></footer>
+<dialog aria-labelledby="dTitle"><form method="dialog"><button aria-label="إغلاق">×</button></form>
+<div class="tag">دراسة حالة &nbsp; / &nbsp; <bdi>BCIS 653</bdi></div>
+<h2 id="dTitle">مخاطر نظام البلاغات البلدية</h2>
+<p>مشروع جماعي ضمن مقرر إدارة مخاطر نظم المعلومات في برنامج الماجستير التنفيذي بجامعة جدة، شاركت فيه بصفتي قائد الفريق ومقدّم المشروع، وعملنا معًا على تقييم مخاطر نظام افتراضي لإدارة البلاغات البلدية، بدءًا من استقبال البلاغ وحتى إغلاقه.</p>
+<h3>مصدر المؤشرات</h3><p>بيانات بلاغات 940 المنشورة لأمانة منطقة الرياض للربع الأول من عام 2026، وفق النتائج المجمّعة في تقرير المشروع وعرضه. المجسّم تمثيلي ولا يعرض مواقع بلاغات فعلية.</p>
+<h3>نطاق التحليل</h3><p>صمّم الفريق خمسة مؤشرات للمخاطر. أمكن حساب مؤشر الإغلاق وحده من بيانات البلاغات. تتطلب المؤشرات الأخرى سجلات إضافية للتشغيل والجودة والإحالة والتدقيق.</p>
+<h3>أدوات الدراسة</h3><p>لوحة تفاعلية باستخدام <bdi>Power BI</bdi>، ومصفوفة احتمالية وأثر، وتحليل كمي للخسارة السنوية المتوقعة. هذا العرض التفاعلي مستقل ويعتمد على ملخصات الدراسة.</p>
+</dialog>
+<script src="app.js"></script><script src="city.js"></script>
+</body></html>
